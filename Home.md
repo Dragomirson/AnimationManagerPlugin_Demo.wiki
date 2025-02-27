@@ -69,9 +69,7 @@ The plugin provides a robust framework for creating, animating, and querying ani
 ---
 
 ### **Troubleshooting**
-- **Animations Not Playing**: Ensure `UAnimationAsset` is compatible with the skeletal mesh’s skeleton, and check `SetUpdateAnimationInEditor(true)` for editor playback.
-- **Mesh Not Attaching**: Verify `AttachToActor` is valid and not pending kill, and enable `SetActorTickEnabled(true)` for transform updates.
-- **Compilation Errors**: Ensure all header files (`Engine/World.h`, `GameFramework/Actor.h`, `Components/SkeletalMeshComponent.h`, `Animation/AnimationAsset.h`) are included, and use `TObjectPtr<UAnimationAsset>` or `TWeakObjectPtr<UAnimationAsset>` for `CurrentAnimation` in `FAnimatedMeshInfo`.
+- ...
 
 ---
 
