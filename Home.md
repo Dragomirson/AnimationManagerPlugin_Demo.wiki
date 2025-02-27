@@ -54,8 +54,6 @@ The plugin provides a robust framework for creating, animating, and querying ani
 ### **Installation**
 1. **Download the Plugin**: Obtain the Animation Manager Plugin from the Unreal Engine Marketplace or NordVader Inc.’s official website.
 2. **Enable in Project**: In Unreal Editor, go to `Edit > Plugins`, search for "Animation Manager Plugin," and enable it for your project.
-3. **Setup**: Add the plugin to your project’s world subsystem in C++ or Blueprint, and include necessary headers (`#include "AnimationSubsystem.h"` and `#include "AMPTypes.h"`).
-4. **Build**: Rebuild your project in Visual Studio or Unreal Build Tool to integrate the plugin.
 
 ---
 
