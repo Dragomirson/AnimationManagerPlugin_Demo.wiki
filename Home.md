@@ -75,7 +75,7 @@ The plugin provides a robust framework for creating, animating, and querying ani
 
 ### **Support**
 - **Contact**: For further assistance, join the NordVader Inc. Discord server at [https://discord.gg/RqjRZpEkux](https://discord.gg/RqjRZpEkux) or contact us via the Unreal Engine Marketplace.
-- **Updates**: Regular updates, bug fixes, and new features will be released based on user feedback, available on GitHub or the Unreal Marketplace.
+- **Updates**: Regular updates, bug fixes, and new features will be released based on user feedback, available on Unreal Marketplace.
 
 ---
 
